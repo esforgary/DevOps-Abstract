@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title description">
+  <title id="title">DevOps</title>
+  <desc id="description">DevOps infinity loop with a terminal prompt mark</desc>
+  <defs>
+    <linearGradient id="loop" x1="12" y1="22" x2="52" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5fe8b0" />
+      <stop offset="0.52" stop-color="#84d9ff" />
+      <stop offset="1" stop-color="#7c8cff" />
+    </linearGradient>
+    <linearGradient id="panel" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1e2530" />
+      <stop offset="1" stop-color="#101319" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0f1217" />
+  <rect x="7" y="7" width="50" height="50" rx="13" fill="url(#panel)" stroke="#273243" stroke-width="2" />
+  <path
+    d="M19 35c5 8 13 8 22-3 6-7 11-8 15-2 2 4 1 9-3 12-6 5-14 0-21-10-7-10-15-15-22-9-5 4-5 12 0 16 6 5 14 1 22-9"
+    fill="none"
+    stroke="url(#loop)"
+    stroke-width="5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M17 22l6 5-6 5" fill="none" stroke="#f4f6f8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M27 33h11" fill="none" stroke="#f4f6f8" stroke-width="3" stroke-linecap="round" />
+</svg>
